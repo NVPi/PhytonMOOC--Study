@@ -1,0 +1,15 @@
+sentence = input("Please write a sentence")
+count = len(sentence)
+char = " "
+
+#print(sentence[0:0 + 1])
+while count != 0:
+    index = sentence.find(char)
+    
+    count = len(sentence)
+    count -= index + 1
+    print(sentence[0:1])
+    sentence = sentence[index + 1:]
+    
+    if index == -1 :
+        break
