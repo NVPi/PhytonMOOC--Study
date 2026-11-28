@@ -1,0 +1,15 @@
+letter1 = input("Please type in the 1st letter: ")
+letter2 = input("Please type in the 2nd letter: ")
+letter3 = input("Please type in the 3rd letter: ")
+
+# Case 1: letter2 is in the middle (e.g., c, b, a or a, b, c)
+if (letter1 > letter2 and letter2 > letter3) or (letter3 > letter2 and letter2 > letter1):
+    print("The letter in the middle is " + letter2)
+
+# Case 2: letter1 is in the middle (e.g., b, a, c or c, a, b)
+elif (letter2 > letter1 and letter1 > letter3) or (letter3 > letter1 and letter1 > letter2):
+    print("The letter in the middle is " + letter1)
+
+# Case 3: If neither 1 nor 2 is the middle, letter3 MUST be the middle!
+else:
+    print("The letter in the middle is " + letter3)
