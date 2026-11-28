@@ -1,0 +1,21 @@
+limit = int(input("Give limit"))
+n1 = 1
+sum1 = 0
+cons = ""
+plus = "+"
+while sum1 < limit:
+    if cons == "":
+        cons = f"{n1}"          
+    else:
+        cons += f" + {n1}"      
+
+    sum1 = sum1 + n1
+  
+    n1 = n1 + 1
+    
+print(f"The consecutive sum: {cons} = {sum1}")
+    
+
+
+
+
