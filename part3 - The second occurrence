@@ -1,0 +1,30 @@
+
+string = input("Please type in a word: ")
+char = input("Please type in a character: ")
+string1 = len(string)
+counter = 0
+occurrences = 0
+while True:
+    index = string.find(char)
+    
+    
+    if index == -1:
+        break
+
+    occurrences += 1
+    #print(counter)
+    if occurrences == 2 :
+        print(f"The second occurrence of the substring is at index {counter + index}.")  
+    counter += len(char) + index 
+
+    string = string[index + len(char):]
+       
+if occurrences < 2 :
+    print("The substring does not occur twice in the string.")     
+      
+        #print(string[index:index + len(char)])
+
+
+  
+   
+    
