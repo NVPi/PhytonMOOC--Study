@@ -1,0 +1,9 @@
+string = input("Please type in a string")
+
+distance = 0
+end =""
+while len(string) > 0 and len(string) != len(end):
+    distance -= 1
+    end += "a"
+    print(string[distance])
+    #print(end)
