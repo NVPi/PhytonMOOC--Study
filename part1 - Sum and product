@@ -1,0 +1,6 @@
+number1 = int(input("Whats your number"))
+number2 = int(input("Whats your number"))
+sum = number1 + number2
+product = number1 * number2
+print(f"The sum of the numbers: {sum}")
+print(f"The product of the numbers: {product}")
