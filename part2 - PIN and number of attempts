@@ -1,0 +1,17 @@
+attempts = 0
+pin = 4321
+while True :
+    pinx = int(input("Whats your pin "))
+    attempts += 1
+    if pinx == pin and attempts == 1 :
+        print("Correct! It only took you one single attempt!")
+        break
+        
+    else :
+        if pinx == 4321:
+            print(f"Correct! It took you {attempts} attempts")
+            break
+        elif pinx != 4321:
+                print("Wrong")
+        
+        
