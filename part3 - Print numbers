@@ -1,0 +1,10 @@
+number = 0
+even = 0
+
+while True:
+    number += 1
+    if number > 30:
+        break
+    elif number % 2 :
+        even += 2
+        print(even)
