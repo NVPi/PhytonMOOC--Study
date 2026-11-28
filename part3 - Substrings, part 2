@@ -1,0 +1,9 @@
+string = input ("Please type in a string")
+counter = 0
+lenghs = 0
+while 1 < len(string) :
+    counter += -1
+    lenghs += 1
+    print(string[counter:])
+    if lenghs == len(string) :
+        break
