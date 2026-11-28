@@ -1,0 +1,10 @@
+string = input("Please type in a word")
+char = input("Please type in a character")
+
+while len(string) > 3 :
+    index = string.find(char)
+    if ((len(string)) - (index) > 3):
+        end = index + 3
+        print(string[index:end])
+    break
+
