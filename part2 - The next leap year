@@ -1,0 +1,10 @@
+year_input = int(input("Year: "))
+current_year = year_input + 1
+
+while True:
+    # A year is a leap year if it is divisible by 4 but not 100,
+    # OR if it is divisible by 400.
+    if (current_year % 4 == 0 and current_year % 100 != 0) or (current_year % 400 == 0):
+        print(f"The next leap year after {year_input} is {current_year}")
+        break
+    current_year += 1
