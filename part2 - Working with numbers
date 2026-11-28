@@ -1,0 +1,31 @@
+
+count = 0
+sum = 0
+mean = 0
+positive = 0
+negative = 0
+while True :
+    numbers=int(input("Please type in integer numbers. Type in 0 to finish."))
+    if numbers == 0 :
+        print("Please type in integer numbers. Type in 0 to finish.")
+        print(f"Numbers typed in {count}")
+        print(f"The sum of the numbers is {sum}")
+        print(f"The mean of the numbers is {mean}")
+        print(f"Positive numbers {positive}")
+        print(f"Negative numbers {negative}")
+        break
+
+
+    elif numbers != 0 and numbers >0 :
+        positive += 1
+        count += 1
+        sum += numbers
+        mean = sum / count
+    else:
+        negative += 1
+        count += 1
+        sum += numbers
+        mean = sum / count
+    
+        
+        
