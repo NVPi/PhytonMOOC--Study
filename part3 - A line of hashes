@@ -1,0 +1,5 @@
+width = int(input("Width: "))
+counter = 0
+while width > counter :
+    print("#", end="")
+    counter += 1
