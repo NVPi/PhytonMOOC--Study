@@ -1,0 +1,17 @@
+number = int(input("Please type in a number"))
+n = 0
+m = 1
+while True:
+    if n > number and m > number:
+        break
+    while number >= n or number >= m : 
+            n = n + 2
+            if n <= number:
+
+                print(n)
+            if m <= number:
+                print(m)
+            m = m + 2
+        
+    
+    
