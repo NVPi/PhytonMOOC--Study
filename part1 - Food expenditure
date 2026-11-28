@@ -1,0 +1,10 @@
+# Write your solution here
+out = int(input("How many times a week do you eat at the student cafeteria? :"))
+price = float(input("The price of your average lunch? :"))
+groceries = float(input("How much spent on groceries?: "))
+weekly = out * price + groceries
+daily = weekly / 7
+
+#print("Average food expenditure:")
+print(f"Daily: {daily} euros")
+print(f"Weekly: {weekly} euros")
