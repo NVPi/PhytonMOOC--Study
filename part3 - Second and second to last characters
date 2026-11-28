@@ -1,0 +1,10 @@
+string = input("Please type in a string: ")
+first = ""
+last = ""
+if len(string[1]) == len(string[-2]) and first == last :
+    first += string[1]
+    last +=  string[-2]
+if first == last:
+    print(f"The second and the second to last characters are {first}")
+else:
+    print("The second and the second to last characters are different")
