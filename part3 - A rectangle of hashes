@@ -1,0 +1,8 @@
+lgt = 0
+while True :
+    string = input("Please type in a string: ")
+    lgt = len(string)
+    print(string)
+    print(lgt * "-" )
+    if string =="":
+        break
