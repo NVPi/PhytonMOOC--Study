@@ -1,0 +1,9 @@
+word = input("Word: ")
+line1 = 30
+line2 = (28 - len(word)) // 2
+end = 30 * "*"
+print(line1 * "*")
+print(len(end[0]) * "*" + line2 * " " + word + (line2 + len(word) % 2) * " " + len(end[-1]) * "*")
+print(line1 * "*")
+
+
