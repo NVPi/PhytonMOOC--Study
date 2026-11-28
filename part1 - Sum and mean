@@ -1,0 +1,8 @@
+# Write your solution here
+number1 = int(input("Whats your number"))
+number2 = int(input("Whats your number"))
+number3 = int(input("Whats your number"))
+number4 = int(input("Whats your number"))
+sum = number1 + number2 + number3 + number4
+mean = (number1 + number2 + number3 + number4) / 4
+print(f"The sum of the numbers is {sum} and the mean is {mean}")
