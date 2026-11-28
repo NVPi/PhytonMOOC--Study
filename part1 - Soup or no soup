@@ -1,0 +1,10 @@
+name = input("Please tell me your name")
+cost = 5.9
+if name != "Jerry" :
+    portions = int(input(f"How many portions"))
+    pp = float(portions * cost)
+    print(f"The total cost is {pp}") 
+#if name == "Jerry" :
+
+print("Next please!")
+
