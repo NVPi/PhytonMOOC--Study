@@ -1,0 +1,9 @@
+while True :
+    print("hi")
+    msg = input("Shall we continue")
+    if msg == "no" :
+        break
+    #print("hi")
+    #print("Shall we continue?")
+    
+print("okay then")
