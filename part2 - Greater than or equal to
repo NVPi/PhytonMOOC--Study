@@ -1,0 +1,9 @@
+numb1 = int(input("Please type number"))
+numb2 = int(input("Please type number2"))
+
+if numb1 > numb2 :
+    print(f"The greater number was: {numb1}")
+elif numb2 > numb1 :
+    print(f"The greater number was: {numb2}")
+elif numb1 == numb2 :
+    print("The numbers are equal!")
