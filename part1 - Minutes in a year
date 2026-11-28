@@ -1,5 +1,0 @@
-year = 365 * 24 * 60
-
-print("Hours in a year:")
-
-print(year)
