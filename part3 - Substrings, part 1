@@ -1,0 +1,7 @@
+string = input ("Please type in a string")
+counter = 0
+while 1 < len(string) :
+    counter += 1
+    print(string[:counter])
+    if counter == len(string) :
+        break
