@@ -1,0 +1,10 @@
+limit = int(input("Give limit"))
+n1 = 1
+sum1 = 0
+n = 0
+
+while sum1 < limit:
+    sum1 = sum1 + n1
+    n1 = n1 + 1
+print(sum1)
+
