@@ -1,0 +1,10 @@
+
+
+upper_limit = int(input("Give me the limit"))
+number = 1
+power = 2
+while number <= upper_limit :
+    print(number)
+    number = number * 2
+
+    
