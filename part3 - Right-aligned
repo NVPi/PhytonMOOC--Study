@@ -1,0 +1,8 @@
+string = input("Please type in a string")
+
+limit = 20
+count = 0
+
+if len(string) < limit :
+    count = limit - len(string)
+    print(count * "*" + string)
